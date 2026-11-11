@@ -6,14 +6,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Учим Бойко — Международная школа шахмат для детей</title>
   <link rel="icon" type="image/x-icon" href="/favicon.ico">
-  <meta name="description" content="Онлайн школа шахмат для детей от 4 лет. Обучение у мастеров FIDE, ежемесячные турниры, 8% преподавателей проходят аттестацию." />
-  
-  <meta name="yandex-verification" content="c6d9c498a52e83e0" />
+ <meta name="description" content="Онлайн школа шахмат для детей от 4 лет. Обучение у мастеров FIDE, ежемесячные турниры, 8% преподавателей проходят аттестацию." />
+ 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
     href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Manrope:wght@300..800&display=swap"
     rel="stylesheet">
+<meta name="yandex-verification" content="c6d9c498a52e83e0" />
 
 <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
@@ -156,16 +156,10 @@ height="0" width="0"></iframe></noscript>
     <div class="hero-bg"></div>
     <div class="container hero-inner">
       <div class="hero-text reveal">
-        <span class="eyebrow">1-я международная школа · с 2018 года</span>
-        <h1>
-          Шахматы<br>
-          <em>как искусство</em><br>
-          мышления<span class="ampersand">.</span>
-        </h1>
-        <p class="hero-sub">
-          Детская школа мастеров. Обучаем играть, побеждать и&nbsp;думать на&nbsp;несколько ходов вперёд&nbsp;— онлайн,
-          у&nbsp;лучших тренеров России, с&nbsp;4&nbsp;лет.
-        </p>
+        <span class="eyebrow">1-я международная школа шахмат · с 2018 года</span>
+        <h1 class="hero-learning-title">Онлайн-школа шахмат<br>для детей от 4 лет</h1>
+        <p class="hero-tagline"><em>Учимся играть и думать самостоятельно.</em></p>
+        <p class="hero-sub">На бесплатном пробном уроке познакомимся с ребёнком, оценим его знания и порекомендуем программу обучения.</p>
         <div class="hero-stats">
           <div class="hero-stat">
             <span class="hero-stat-num">8<small>%</small></span>
@@ -197,11 +191,15 @@ height="0" width="0"></iframe></noscript>
         <h2 class="offer-title" id="heroFormTitle">Пробный урок<br><em>бесплатно</em></h2>
         <p class="offer-desc">Оценим знания ребёнка и дадим вам рекомендации по обучению.</p>
         <form id="heroForm" class="hero-signup-form">
+          <div class="hero-countdown" id="heroCountdown" hidden>
+            <div class="hero-countdown-caption"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6M12 2v3"/></svg><span>До конца акции</span></div>
+            <div class="hero-countdown-digits" role="timer" aria-live="off" aria-label="Осталось 0 часов 27 минут 0 секунд"><span data-hours>00</span><span class="hero-countdown-colon" aria-hidden="true">:</span><span data-minutes>27</span><span class="hero-countdown-colon" aria-hidden="true">:</span><span data-seconds>00</span></div>
+          </div>
           <label for="hero-name">Имя родителя <span>необязательно</span></label>
           <input id="hero-name" name="name" type="text" autocomplete="name" placeholder="Как к вам обращаться" maxlength="100">
           <label for="hero-phone">Телефон</label>
-          <input id="hero-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required maxlength="25">
-          <button class="offer-cta submit-btn" type="submit">Записаться бесплатно <span aria-hidden="true">↗</span></button>
+          <input id="hero-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required maxlength="25">
+          <button class="offer-cta submit-btn" type="submit">Попробовать бесплатно <span aria-hidden="true">↗</span></button>
           <p class="hero-form-note">Свяжемся с вами, чтобы согласовать время.</p>
           <p class="hero-form-consent">Нажимая кнопку, вы соглашаетесь с <a href="personal_data_policy.html">политикой обработки персональных данных</a>.</p>
         </form>
@@ -233,11 +231,17 @@ height="0" width="0"></iframe></noscript>
   <!-- ============================================================
      BENEFITS
      ============================================================ -->
+  <section class="chess-philosophy" aria-labelledby="chessPhilosophyTitle">
+    <div class="container">
+      <h2 id="chessPhilosophyTitle">Шахматы <em>как искусство</em> мышления<span>.</span></h2>
+    </div>
+  </section>
+
   <section class="section benefits" id="about">
     <div class="container">
       <div class="section-header reveal">
         <div>
-          <span class="eyebrow">Что развивает шахматы</span>
+          <span class="eyebrow">Что развивают шахматы</span>
           <h2>База для <em>взрослой</em> жизни</h2>
         </div>
         <p>Не&nbsp;просто игра&nbsp;— инструмент, который формирует характер, дисциплину и&nbsp;способ мышления, который
@@ -555,7 +559,7 @@ height="0" width="0"></iframe></noscript>
                 <label class="quiz-contact-label" for="quizName">Имя родителя <span>(необязательно)</span></label>
                 <input type="text" class="quiz-input" placeholder="Как к вам обращаться" id="quizName" autocomplete="name">
                 <label class="quiz-contact-label" for="quizPhone">Телефон для связи</label>
-                <input type="tel" class="quiz-input" placeholder="+7 (___) ___-__-__" id="quizPhone" inputmode="tel" autocomplete="tel" required>
+                <input type="tel" class="quiz-input" id="quizPhone" inputmode="tel" autocomplete="tel" required>
                 <p class="quiz-consent">
                   Нажимая «Записаться на пробное», вы&nbsp;соглашаетесь с&nbsp;<a
                     href="personal_data_policy.html">политикой обработки персональных данных</a>.
@@ -1597,6 +1601,37 @@ height="0" width="0"></iframe></noscript>
       }
     })();
   </script>
+<script>
+(() => {
+  const panel = document.getElementById('heroCountdown');
+  if (!panel) return;
+  const duration = 27 * 60 * 1000;
+  const key = 'uchimboyko.heroCountdown27.v1';
+  let deadline = Date.now() + duration;
+  try {
+    const saved = Number(localStorage.getItem(key));
+    if (Number.isFinite(saved) && saved > 0 && saved <= deadline) deadline = saved;
+    else localStorage.setItem(key, String(deadline));
+  } catch (_) { /* The timer still works if browser storage is unavailable. */ }
+  const minutes = panel.querySelector('[data-minutes]');
+  const seconds = panel.querySelector('[data-seconds]');
+  const clock = panel.querySelector('[role="timer"]');
+  let interval;
+  function tick() {
+    const remaining = Math.max(0, Math.min(27 * 60, Math.ceil((deadline - Date.now()) / 1000)));
+    const m = Math.floor(remaining / 60), s = remaining % 60;
+    minutes.textContent = String(m).padStart(2, '0');
+    seconds.textContent = String(s).padStart(2, '0');
+    clock.setAttribute('aria-label', 'Оставшееся время: 0 ч. ' + m + ' мин. ' + s + ' сек.');
+    if (!remaining && interval) { clearInterval(interval); interval = null; }
+    return remaining;
+  }
+  if (tick()) interval = setInterval(tick, 1000);
+  panel.hidden = false;
+  document.addEventListener('visibilitychange', tick);
+  window.addEventListener('pageshow', tick);
+})();
+</script>
 </body>
 
 </html>
